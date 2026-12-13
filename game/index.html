@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinderward — a turn-based tactics stand at the lantern shrine</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="board" width="1280" height="760" tabindex="0"
+    aria-label="Cinderward tactics board. Click a hero, then a blue tile to move, then an enemy in red range to attack. Arrow keys move the cursor, Enter confirms, Tab cycles heroes, Space ends the turn."></canvas>
+  <p id="fallback">Cinderward needs JavaScript and a desktop browser. Five wardens hold the lantern shrine
+  against the ash-host: move on blue tiles, strike in red range, mind the forest and the hills,
+  and do not let the Ashlord cross the bridge.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
